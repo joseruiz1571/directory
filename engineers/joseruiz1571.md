@@ -67,7 +67,7 @@ projects:
 
 Jose Ruiz-Vazquez is a GRC Engineer and President of the GRC Engineering Club's Austin chapter. He turns control language into gates that run and evidence a stranger can check: policy-as-code tests that fail closed, continuous control testing on live infrastructure, and signed OSCAL results mapped to SOC 2, ISO 27001, CMMC, NIST 800-53 and the AI frameworks (ISO 42001, NIST AI RMF, the EU AI Act). AI agents are his edge: Colophon seals an agent's tool-use session into a signed packet an auditor can verify.
 
-He has spent more than fifteen years in libraries, the last ten as a library lead at Austin Public Library and the last three as a supervisor, where he serves on the library's AI Implementation Team. His work is on [GitHub](https://github.com/joseruiz1571) and at [builtbyjrv.com](https://builtbyjrv.com). He holds CGE-P and CGE-AUD, and is open to full-time GRC Engineer, GRC Analyst and AI governance roles, Austin hybrid or remote, in English and Spanish.
+He has spent ten years in public library leadership at Austin Public Library, the last three as a supervisor, and serves on the library's AI Implementation Team. His work is on [GitHub](https://github.com/joseruiz1571) and at [builtbyjrv.com](https://builtbyjrv.com). He holds CGE-P and CGE-AUD, and is open to full-time GRC Engineer, GRC Analyst and AI governance roles, Austin hybrid or remote, in English and Spanish.
 
 ## Experience Highlights
 
